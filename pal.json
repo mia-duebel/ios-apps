@@ -1,0 +1,15 @@
+{
+  "name": "Mia Dübel’s Apps",
+  "subtitle": "My Apps and such",
+  "localizedSubtitles": {
+    "en": "",
+    "en-US": "My Apps and such"
+  },
+  "description": "A collection of my apps.",
+  "iconURL": "https://github.com/mia-duebel.png",
+  "website": "https://github.com/mia-duebel/ios-apps",
+  "fediUsername": "mia.duebel",
+  "tintColor": "#FF00C8",
+  "featuredApps": [],
+  "apps": []
+}
