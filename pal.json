@@ -10,6 +10,25 @@
   "website": "https://github.com/mia-duebel/ios-apps",
   "fediUsername": "mia.duebel",
   "tintColor": "#FF00C8",
-  "featuredApps": [],
-  "apps": []
+  "featuredApps": [
+    "cc.duebel.mia.apps.ruecklicht.ios.altstore.pal"
+  ],
+  "apps": [
+    {
+      "name": "Rücklicht",
+      "bundleIdentifier": "cc.duebel.mia.apps.ruecklicht.ios.altstore.pal",
+      "developerName": "Mia Dübel",
+      "localizedDescription": "Quickly have a bicycle light.",
+      "iconURL": "https://github.com/mia-duebel/rucklicht/raw/refs/heads/mane/docs/rucklicht-icon.svg",
+      "tintColor": "#FF1500",
+      "category": "utilities",
+      "beta": true,
+      "versions": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "marketplaceID": "6841231148"
+    }
+  ]
 }
