@@ -19,7 +19,7 @@
       "bundleIdentifier": "cc.duebel.mia.apps.ruecklicht.ios.altstore.pal",
       "developerName": "Mia Dübel",
       "localizedDescription": "Quickly have a bicycle light.",
-      "iconURL": "https://github.com/mia-duebel/rucklicht/raw/refs/heads/mane/docs/rucklicht-icon.svg",
+      "iconURL": "https://mia-duebel.github.io/ios-apps/apps/rucklicht/icon.png",
       "tintColor": "#FF1500",
       "category": "utilities",
       "beta": true,
